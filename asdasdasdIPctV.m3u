@@ -157,7 +157,9 @@ https://fast-channel-stg.vtvdigital.vn/playout/channels/auto-ca-nhac/master.m3u8
 https://fast-channel-stg.vtvdigital.vn/playout/channels/auto-du-lich-kham-pha/master.m3u8
 #EXTINF:-1 tvg-id="vtvgo-fast-vui-ve" group-title="🔴| Livestream | VTVGo + VTVPrime + THVLi" tvg-logo="https://thumb.vtvdigital.org/transform?url=https://vtvgo-next-assets.vtvdigital.vn/prod/images/channel/20261106/2026110609/43f9e686-937a-4367-a8de-aece483e03ad-THUMBNAIL-KENH-VTVgo-Fast-Channel-500x281.png", VTVGo - Vui Vẻ
 https://fast-channel-stg.vtvdigital.vn/playout/channels/auto-vui-ve/master.m3u8
-#EXTINF:-1  group-title="🔴| Livestream | VTVGo + VTVPrime + THVLi" tvg-logo="https://vtvprime.vn/sideLogoBig.png", VTVPrime 188
+#EXTINF:-1 group-title="🔴| Livestream | VTVGo + VTVPrime + THVLi" tvg-logo="https://img.vtvprime.vn/1UkMX8mNKTwS41bXs-jB-zgkiVSCd2-fauPS6ivhfbw/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvMTE3NDQ2NTYtMTkzNS00NGQzLWJiNmItZGNmMmVhZWYyMzgxLnBuZw==.png", VTVPrime UEFA
+https://vrhxx6ozhpliv.vcdn.cloud/hls/playout.m3u8
+#EXTINF:-1 group-title="🔴| Livestream | VTVGo + VTVPrime + THVLi" tvg-logo="https://vtvprime.vn/sideLogoBig.png", VTVPrime 188
 https://qipmgzougxliv.vcdn.cloud/app/stream/master.m3u8
 #EXTINF:-1 group-title="🔴| Livestream | VTVGo + VTVPrime + THVLi" tvg-id="fast_thvl-phim" tvg-name="THVL Phim" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/THVLPhim_logo.png", THVL Phim
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
