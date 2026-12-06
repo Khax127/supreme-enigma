@@ -1611,7 +1611,7 @@ https://stream.intchoson.com/kctv/index.m3u8
 https://live.koryocdn.org/kctv/index.m3u8
 #EXTINF:-1 tvg-id="kctv" group-title="🇰🇵| Triều Tiên" tvg-logo="https://resources-juchetv.vercel.app/channels/assets/images/Mansudae-TV.png", Mansudae TV (HD) (Kênh Giải Trí) 
 https://live.koryocdn.org/mansudae/index.m3u8
-#EXTINF:-1 tvg-id="kctv" group-title="🇰🇵| Triều Tiên" tvg-logo="https://resources-juchetv.vercel.app/channels/assets/images/Ryongnamsan-tv.png", Ryongnamsan TV (HD) (Kênh Kiến Thức)
+#EXTINF:-1 tvg-id="kctv" group-title="🇰🇵| Triều Tiên" tvg-logo="https://resources-juchetv.vercel.app/channels/assets/images/Ryongnamsan-tv.png", Ryongnamsan TV (HD) (Kênh Giáo Dục)
 https://live.koryocdn.org/ryongnamsan/index.m3u8
 #EXTINF:-1 tvg-id="kctv" group-title="🇰🇵| Triều Tiên" tvg-logo="https://resources-juchetv.vercel.app/channels/assets/images/Sports-TV.png", 체육 TV (HD) (Kênh Thể Thao)
 https://live.koryocdn.org/sports/index.m3u8
