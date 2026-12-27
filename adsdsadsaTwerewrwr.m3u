@@ -1848,81 +1848,221 @@ https://cdn-live.dltv.ac.th/dltv15.m3u8
 
 
 
-#EXTINF:-1 tvg-id="TVK.kh"  tvg-logo="https://i.imgur.com/5hPxjcl.png" group-title="🇰🇭 | Campuchia", TVK1
+#EXTINF:-1 tvg-id="TVK.kh" tvg-name="TVK1" tvg-logo="https://i.imgur.com/5hPxjcl.png" group-title="🇰🇭 | Campuchia", TVK1 (sv1)
 https://live.kh.malimarcdn.com/live/tvk.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="TVK.kh"  tvg-logo="https://i.imgur.com/5hPxjcl.png" group-title="🇰🇭 | Campuchia", TVK1 (TV360)
-https://es1-p1-netcdn.metfone.com.kh/netcdn-live-9/live/tvk.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="TVK2.kh"  tvg-logo="https://i.imgur.com/FYqvxUM.png" group-title="🇰🇭 | Campuchia", TVK2
+#EXTINF:-1 tvg-id="TVK.kh" tvg-name="TVK" tvg-logo="https://i.postimg.cc/xds5mfzX/kkkk.png" group-title="🇰🇭 | Campuchia", TVK1 (sv2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://live.kh.malimarcdn.com/live/tvk.stream/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="TVK2.kh" tvg-name="TVK2" tvg-logo="https://i.imgur.com/FYqvxUM.png" group-title="🇰🇭 | Campuchia", TVK2 (sv1)
 https://live.kh.malimarcdn.com/live/tvk2.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="TVK2.kh"  tvg-logo="https://i.imgur.com/FYqvxUM.png" group-title="🇰🇭 | Campuchia", TVK2 (TV360)
-https://tr-netcdn.metfone.com.kh/netcdn-live-10/live/tvk2.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="BTVNews.kh" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2024/01/12/14/1705042819203/e28960d7e595_640_360.png" group-title="🇰🇭 | Campuchia", BTV News
-https://tr-netcdn.metfone.com.kh/netcdn-live-7/livetest/bayontest.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="TV5Cambodia.kh" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2024/02/05/17/1707129557389/033bde821399_480_270.jpg" group-title="🇰🇭 | Campuchia", TV5
-https://tr-netcdn.metfone.com.kh/netcdn-live-36/36/output/index.m3u8
-#EXTINF:-1 tvg-id="MoI.kh" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2024/02/07/16/1707297979625/8eb56334a331_640_360.jpeg" group-title="🇰🇭 | Campuchia", MoI TV (sv1)
-https://live-ali10.tv360.metfone.com.kh/hls/MOITV.m3u8
-#EXTINF:-1 tvg-id="MoI.kh" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2024/02/07/16/1707297979625/8eb56334a331_640_360.jpeg" group-title="🇰🇭 | Campuchia", MoI TV (sv2)
-https://tr-netcdn.metfone.com.kh//netcdn-live-12/hls/MOITV.m3u8
-#EXTINF:-1 tvg-id="MoINFO.kh" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2024/03/27/12/1711515725254/0b910e25098d_480_270.jpg" group-title="🇰🇭 | Campuchia", MoINFO TV
-https://tr-netcdn.metfone.com.kh/netcdn-live-37/37/output/index.m3u8
-#EXTINF:-1 tvg-id="MoINFO.kh" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2024/08/12/14/1723449253598/5ad4ad185c94_480_270.jpg" group-title="🇰🇭 | Campuchia", ABC TV
-https://tr-netcdn.metfone.com.kh/netcdn-live-21/live/streams/live_2.m3u8
-#EXTINF:-1 tvg-id="FreshNews.kh" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2024/02/07/16/1707297941160/d71cebdcf8c1_480_270.jpeg" group-title="🇰🇭 | Campuchia", FN TV (Fresh News)
-https://live-ali9.tv360.metfone.com.kh/live/ngrp:myStream_all/playlist.m3u8
-#EXTINF:-1 tvg-id="FreshNews.kh" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2025/02/25/13/1740466278852/8e1a8fd1c795_480_270.jpg" group-title="🇰🇭 | Campuchia", EAC NEWS
-https://tr-netcdn.metfone.com.kh/netcdn-live-18/LiveApp/streams/eacnews.m3u8
+#EXTINF:-1 tvg-id="TVK2.kh" tvg-name="TVK 2" tvg-logo="https://i.postimg.cc/9FWD6GSM/2222.png" group-title="🇰🇭 | Campuchia", TVK2 (sv2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://live.kh.malimarcdn.com/live/tvk2.stream/chunklist.m3u8
 
+#EXTINF:-1 tvg-id="BTVNews.kh" tvg-name="BTV" tvg-logo="https://i.postimg.cc/mrt0X6hX/BTV.png" group-title="🇰🇭 | Campuchia", BTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://live.pdtvhd.com/hls/btvhd.m3u8
 
+#EXTINF:-1 tvg-id="CTN.kh" tvg-name="CTN" tvg-logo="https://i.imgur.com/r523kOq.png" group-title="🇰🇭 | Campuchia", CTN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://restream.pdtvhd.com/memfs/5231f568-ea7f-44b7-8ef1-949c34dcfb27.m3u8
 
-#EXTINF:-1 tvg-id="CTV9.kh"  tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2024/02/07/16/1707299566869/85858ba54564_480_270.jpeg" group-title="🇰🇭 | Campuchia",CTV9 HD 
-https://live-evg6.tv360.metfone.com.kh/CTV9HD.m3u8
-#EXTINF:-1 tvg-id="CTV9.kh"  tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2024/02/16/11/1708056311104/13178cebbc02_480_270.jpg" group-title="🇰🇭 | Campuchia",PNN
-https://live-evg13.tv360.metfone.com.kh/live/pnn.m3u8
-#EXTINF:-1 tvg-id="BayonTV.kh" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2024/01/14/22/1705244635360/e137b9aa68e8_640_360.png" group-title="🇰🇭 | Campuchia",Bayon TV
-https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="SEATV.kh" tvg-logo="https://i.imgur.com/oZPorvg.png" group-title="🇰🇭 | Campuchia",SEATV
+#EXTINF:-1 tvg-id="CNC.kh" tvg-name="CNC" tvg-logo="https://i.postimg.cc/3Nd17P5P/cnc.jpg" group-title="🇰🇭 | Campuchia", CNC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://ip.pdtvhd.com/live/streams/cnctv.m3u8
+
+#EXTINF:-1 tvg-id="MyTV.kh" tvg-name="MyTV" tvg-logo="https://i.postimg.cc/Nj76hg2h/13-400-import.png" group-title="🇰🇭 | Campuchia", MyTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://restream.pdtvhd.com/memfs/8e82d5de-ad22-4288-b64c-70e95e128705.m3u8
+
+#EXTINF:-1 tvg-id="Town.kh" tvg-name="Town HD" tvg-logo="https://i.postimg.cc/2yhLkdGT/c312928b2c77-640-360.png" group-title="🇰🇭 | Campuchia", Town HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://stream.pdtvhd.com/LiveApp/streams/Townfullhd.m3u8
+
+#EXTINF:-1 tvg-id="itv-hd" tvg-name="ITV HD" tvg-logo="https://i.postimg.cc/ZK6MdXfZ/logo-(4).png" group-title="🇰🇭 | Campuchia", ITV HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://live.pdtvhd.com/hls/itvhdtv726.m3u8
+
+#EXTINF:-1 tvg-id="ApsaraTV11.kh" tvg-name="Apsara" tvg-logo="https://i.imgur.com/9wJe71I.png" group-title="🇰🇭 | Campuchia", Apsara
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://live.ams.com.kh/app/stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TV5Cambodia.kh" tvg-name="TV5" tvg-logo="https://i.imgur.com/iMZLyoX.png" group-title="🇰🇭 | Campuchia", TV5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://stream.pdtvhd.com/live/streams/ctv5.m3u8
+
+#EXTINF:-1 tvg-id="ctv8" tvg-name="CTV8" tvg-logo="https://i.imgur.com/yrdr4Po.png" group-title="🇰🇭 | Campuchia", CTV8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://live.pdtvhd.com/hls/ctv8hdtv726.m3u8
+
+#EXTINF:-1 tvg-id="CTV9.kh" tvg-name="CTV9" tvg-logo="https://i.postimg.cc/SQCbRw14/CTV9-logo.png" group-title="🇰🇭 | Campuchia", CTV9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://stream.pdtvhd.com/live/streams/ctv9_hd_playlist.m3u8
+
+#EXTINF:-1 tvg-id="SEATV.kh" tvg-name="SEATV" tvg-logo="https://i.imgur.com/oZPorvg.png" group-title="🇰🇭 | Campuchia", SEATV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
 https://seatv.netlinkbroadcaster.com/hls/test.m3u8
-#EXTINF:-1 tvg-id="ApsaraTV11.kh" tvg-logo="https://i.imgur.com/9wJe71I.png" group-title="🇰🇭 | Campuchia",Apsara TV
-https://live-evg5.tv360.metfone.com.kh/app/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="PNN.kh" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2024/02/13/17/1707820237740/26e469bd7297_480_270.jpg" group-title="🇰🇭 | Campuchia",MSJ TV
-https://live-ali7.tv360.metfone.com.kh/live/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="Town.kh" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2024/11/18/11/1731904787957/c312928b2c77_480_270.jpg" group-title="🇰🇭 | Campuchia",Town full HD
-https://tr-netcdn.metfone.com.kh/netcdn-live-11/LiveApp/streams/TownTVHD.m3u8
-#EXTINF:-1 tvg-id="Town.kh" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2024/11/25/13/1732517765914/828e496870ef_480_270.jpg" group-title="🇰🇭 | Campuchia",NTV
-https://tr-netcdn.metfone.com.kh/netcdn-live-39/LiveApp/streams/ntvhd.m3u8
-#EXTINF:-1 tvg-id="Town.kh" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2025/01/19/23/1737305830516/c2a7bd02aec1_640_360.png" group-title="🇰🇭 | Campuchia",AGG HDTV
-https://tr-netcdn.metfone.com.kh/netcdn-live-30/LiveApp/streams/AGG.tv360.metfone.com.kh.m3u8
-#EXTINF:-1 tvg-id="Town.kh" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2025/02/28/14/1740728168112/980a6dd90a66_640_360.png" group-title="🇰🇭 | Campuchia",AGG Music (nhạc quẩy Khơ me)
-https://tr-netcdn.metfone.com.kh/netcdn-live-31/LiveApp/streams/AGGMusic.tv360.metfone.com.kh.m3u8
 
+#EXTINF:-1 tvg-id="msj-tv" tvg-name="MSJ TV" tvg-logo="https://i.postimg.cc/ZKBq1ncm/logomsj.png" group-title="🇰🇭 | Campuchia", MSJ TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://live.msjtv.com/live/streams/playlist.m3u8
 
-#EXTINF:-1 tvg-id="e-learning.kh" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2025/04/21/14/1745222147301/64451fc94454_640_360.png" group-title="🇰🇭 | Campuchia",E-Learning (TV360)
-https://tr-netcdn.metfone.com.kh/netcdn-live-45/live/streams/E-Learning.m3u8
-#EXTINF:-1 tvg-id="Cartoon.kh" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2025/02/28/08/1740707317507/94695235424d_640_360.png" group-title="🇰🇭 | Campuchia",Metfone Cartoon (TV360)
-https://live-evg3.tv360.metfone.com.kh/live_hq/14_metfone_cartoon/playlist.m3u8
-#EXTINF:-1 tvg-id="e-learning.kh" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2025/02/28/08/1740707393446/3be46146465c_640_360.png" group-title="🇰🇭 | Campuchia",Metfone Film (TV360)
-https://live-evg3.tv360.metfone.com.kh/live_hq/13_metfone_film/playlist.m3u8
+#EXTINF:-1 tvg-id="ntv" tvg-name="NTV" tvg-logo="https://i.postimg.cc/DwGTZj30/NTV.png" group-title="🇰🇭 | Campuchia", NTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://cdn.pdtvhd.com/tv360/streams/Ntvhd.m3u8
 
+#EXTINF:-1 tvg-id="MoI.kh" tvg-name="MOI TV" tvg-logo="https://i.postimg.cc/G28Jwyyp/MOI-TV.png" group-title="🇰🇭 | Campuchia", MOI TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://stream.moi-tv.net/hls/MOITV/manifest.m3u8
 
-#EXTINF:-1 tvg-id="e-learning.kh" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2024/11/26/17/1732618166669/242ad3bb007b_480_270.jpg" group-title="🇰🇭 | Campuchia",Film+ (TV360) (sv1)
+#EXTINF:-1 tvg-id="MoINFO.kh" tvg-name="MoINFO" tvg-logo="https://i.postimg.cc/m2cVfK7h/Mo-INFO.png" group-title="🇰🇭 | Campuchia", MoINFO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://ip.pdtvhd.com/live/streams/Moinfo.m3u8
+
+#EXTINF:-1 tvg-id="abc-cambodia" tvg-name="ABC Cambodia" tvg-logo="https://i.postimg.cc/qMvkwxVy/photo-2024-06-03-07-51-59.png" group-title="🇰🇭 | Campuchia", ABC Cambodia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://ip.pdtvhd.com/live/streams/ABCCambodia.m3u8
+
+#EXTINF:-1 tvg-id="FreshNews.kh" tvg-name="Fresh News" tvg-logo="https://i.postimg.cc/6QqYthbL/unnamed.png" group-title="🇰🇭 | Campuchia", Fresh News
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://restream.pdtvhd.com/memfs/5f603d2d-b77e-43a6-b11d-7278aeb661ee.m3u8
+
+#EXTINF:-1 tvg-id="eac-news" tvg-name="EAC News" tvg-logo="https://i.postimg.cc/sXyx5nFy/5.png" group-title="🇰🇭 | Campuchia", EAC News
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://live.eac-news.com/LiveApp/streams/eacnews.m3u8
+
+#EXTINF:-1 tvg-id="khmer-tv" tvg-name="Khmer TV" tvg-logo="https://i.postimg.cc/mDjv1Krj/1.png" group-title="🇰🇭 | Campuchia", Khmer TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://livefta.malimarcdn.com/ftaedge00/khmertv2020.stream/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="ebc-education" tvg-name="EBC Education" tvg-logo="https://i.postimg.cc/YqLRBnzf/New-Project.png" group-title="🇰🇭 | Campuchia", EBC Education
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://iptv.ebc.edu.kh/iptv/channel/1.m3u8
+
+#EXTINF:-1 tvg-id="lifelong-learning" tvg-name="Lifelong Learning" tvg-logo="https://i.postimg.cc/6QW2v9HN/logo-(15).png" group-title="🇰🇭 | Campuchia", Lifelong Learning
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://iptv.ebc.edu.kh/iptv/channel/2.m3u8
+
+#EXTINF:-1 tvg-id="asia" tvg-name="ASIA" tvg-logo="https://i.postimg.cc/wBcmKBhZ/logo.png" group-title="🇰🇭 | Campuchia", ASIA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://stream.mekongtv.net/livemp4/B2BChannel.stream/chunklist_w1580825333.m3u8
+
+#EXTINF:-1 tvg-id="ardb-tv" tvg-name="ARDB TV" tvg-logo="https://i.postimg.cc/vTyPFx1b/4.png" group-title="🇰🇭 | Campuchia", ARDB TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8
+
+#EXTINF:-1 tvg-id="netlinkbroadcaste" tvg-name="Netlinkbroadcaste" tvg-logo="https://i.postimg.cc/q7XN1Tdd/logo-(5).png" group-title="🇰🇭 | Campuchia", Netlinkbroadcaste
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://netlink.netlinkbroadcaster.com/hls/test.m3u8
+
+#EXTINF:-1 tvg-id="sangkem-tv" tvg-name="Sangkem TV" tvg-logo="https://i.postimg.cc/pV6k59RJ/logo-(24).png" group-title="🇰🇭 | Campuchia", Sangkem TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://live.sangkemtv.com/memfs/sangkem.m3u8
+
+#EXTINF:-1 tvg-id="film-plus.kh" tvg-name="Film+ (TV360)" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2024/11/26/17/1732618166669/242ad3bb007b_640_360.jpg" group-title="🇰🇭 | Campuchia", Film+ (TV360)
 https://laotv.nkcentral.group/live/camtv3/index.m3u8
-#EXTINF:-1 tvg-id="e-learning.kh" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2024/11/26/17/1732618166669/242ad3bb007b_480_270.jpg" group-title="🇰🇭 | Campuchia",Film+ (TV360) (sv2)
-https://tr-netcdn.metfone.com.kh/netcdn-live-42/live/camtv3/index.m3u8
-
-#EXTINF:-1 tvg-id="e-learning.kh" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2024/12/16/11/173432396124/63f6ffbc391d_480_270.jpg" group-title="🇰🇭 | Campuchia",Show (TV360) (sv1)
+#EXTINF:-1 tvg-id="show.kh" tvg-name="Show (TV360)" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2024/12/16/11/173432396124/63f6ffbc391d_640_360.jpg" group-title="🇰🇭 | Campuchia", Show (TV360)
 https://laotv.nkcentral.group/live/laotv3/index.m3u8
-#EXTINF:-1 tvg-id="e-learning.kh" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2024/12/16/11/173432396124/63f6ffbc391d_480_270.jpg" group-title="🇰🇭 | Campuchia",Show (TV360) (sv2)
-https://tr-netcdn.metfone.com.kh/netcdn-live-43/live/laotv3/index.m3u8
-
-#EXTINF:-1 tvg-id="e-learning.kh" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2024/09/16/12/1726462947279/aa939205064f_480_270.jpg" group-title="🇰🇭 | Campuchia",GenZ (TV360) (sv1)
+#EXTINF:-1 tvg-id="khmer-vibe.kh" tvg-name="Khmer Vibe (TV360)" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2024/09/16/12/1726462947279/aa939205064f_640_360.jpg" group-title="🇰🇭 | Campuchia", Khmer Vibe (TV360)
 https://laotv.nkcentral.group/live/camtv2/index.m3u8
-#EXTINF:-1 tvg-id="e-learning.kh" tvg-logo="https://img-evg4.tv360.metfone.com.kh/vtc-image/2024/09/16/12/1726462947279/aa939205064f_480_270.jpg" group-title="🇰🇭 | Campuchia",GenZ (TV360) (sv2)
-https://tr-netcdn.metfone.com.kh/netcdn-live-41/live/camtv2/index.m3u8
 
+#EXTINF:-1 tvg-id="news-asia" tvg-name="News Asia" tvg-logo="https://i.postimg.cc/fWJ80ZsD/unnamed.png" group-title="🇰🇭 | Campuchia", News Asia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+#EXTINF:-1 tvg-id="tv5-monde" tvg-name="TV5 Monde" tvg-logo="https://i.postimg.cc/8Cqvrd4m/mobile-app-icon-new.webp" group-title="🇰🇭 | Campuchia", TV5 Monde
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://hls01ns.antenaplay.ro/hls/tv5-monde-europe-sd/index.m3u8
 
-
-
+#EXTINF:-1 tvg-id="bein-4k" tvg-name="beIN 4K" tvg-logo="https://i.postimg.cc/sDmbvYTF/logo-(1).png" group-title="🇰🇭 | Campuchia",beIN 4K
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://live.pdtvhd.com/hls/beIN4K.m3u8
+#EXTINF:-1 tvg-id="beinsport" tvg-name="BEINSPORT" tvg-logo="https://i.postimg.cc/Qd6vzrbF/logo-(7).png" group-title="🇰🇭 | Campuchia",BEINSPORT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://live.pdtvhd.com/hls/BEINSPORT.m3u8
+#EXTINF:-1 tvg-id="bein-sports-1" tvg-name="beIN Sports 1" tvg-logo="https://i.postimg.cc/y6mbbM3C/logo1.png" group-title="🇰🇭 | Campuchia",beIN Sports 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://server.pdtvhd.com/hls/beINSports1.m3u8
+#EXTINF:-1 tvg-id="bein-sports-2" tvg-name="beIN Sports 2" tvg-logo="https://i.postimg.cc/9Xkrsn61/logo-(5).png" group-title="🇰🇭 | Campuchia",beIN Sports 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://server.pdtvhd.com/hls/beINSports2.m3u8
+#EXTINF:-1 tvg-id="bein-sports-3" tvg-name="beIN Sports 3" tvg-logo="https://i.postimg.cc/xC0zTNgd/logo-(4).png" group-title="🇰🇭 | Campuchia",beIN Sports 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://server.pdtvhd.com/hls/beINSports3.m3u8
+#EXTINF:-1 tvg-id="bein-sports-4" tvg-name="beIN Sports 4" tvg-logo="https://i.postimg.cc/rFSRW9b6/logo-(6).png" group-title="🇰🇭 | Campuchia",beIN Sports 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://server.pdtvhd.com/hls/beINSports4.m3u8
+#EXTINF:-1 tvg-id="fifa" tvg-name="Fifa +" tvg-logo="https://i.postimg.cc/DfrvM8b4/logo-(8).png" group-title="🇰🇭 | Campuchia",Fifa +
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://ip.pdtvhd.com/LiveApp/streams/fifahdtv.m3u8
+#EXTINF:-1 tvg-id="fifa" tvg-name="Fifa" tvg-logo="https://i.postimg.cc/fLh4cfCp/logo.png" group-title="🇰🇭 | Campuchia",Fifa
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://ip.pdtvhd.com/LiveApp/streams/fifahd.m3u8
+#EXTINF:-1 tvg-id="trt-spor" tvg-name="TRT Spor" tvg-logo="https://i.postimg.cc/FHRT7Ct6/logo-(1).png" group-title="🇰🇭 | Campuchia",TRT Sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://live.pdtvhd.com/hls/trtspor.m3u8
+#EXTINF:-1 tvg-id="espn" tvg-name="ESPN" tvg-logo="https://i.postimg.cc/j2XP4d1S/logo.png" group-title="🇰🇭 | Campuchia",ESPN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://server.pdtvhd.com/hls/ESPN.m3u8
+#EXTINF:-1 tvg-id="musicmax24" tvg-name="MusicMAX24" tvg-logo="https://i.postimg.cc/7hmQqPQ2/logo-(14).png" group-title="🇰🇭 | Campuchia",MusicMAX24
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://ip.pdtvhd.com/live/streams/MusicMAX24.m3u8
+#EXTINF:-1 tvg-id="movie" tvg-name="Movie" tvg-logo="https://i.postimg.cc/dtBH6GZv/logo-(8).png" group-title="🇰🇭 | Campuchia",Movie
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://ip.pdtvhd.com/live/streams/PDTVMovies.m3u8
+#EXTINF:-1 tvg-id="movie" tvg-name="Movie 2" tvg-logo="https://i.postimg.cc/rsCgJJz1/logo-(1).png" group-title="🇰🇭 | Campuchia",Movie 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://ip.pdtvhd.com/Khmer/streams/PDTVHDMovie.m3u8
+#EXTINF:-1 tvg-id="wecinema" tvg-name="Wecinema" tvg-logo="https://i.postimg.cc/tRDvBY6p/cctv1-(1).png" group-title="🇰🇭 | Campuchia",Wecinema
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://live.pdtvhd.com/hls/wecinema.m3u8
+#EXTINF:-1 tvg-id="candy" tvg-name="Candy" tvg-logo="https://i.postimg.cc/W1XJXy63/logo-(3).png" group-title="🇰🇭 | Campuchia",Candy
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://ip.pdtvhd.com/live/streams/CANDY.m3u8
 
 #EXTINF:-1 group-title="🇷🇺| Nga và khối SNG" tvg-logo="https://i.imgur.com/doB5MlE.png",Первый канал HD(Gốc)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
@@ -2393,7 +2533,6 @@ https://cdn.qd.je/163189/cctv17
 
 
 
-
 #EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV1.png" group-title="🇨🇳 | Trung Quốc",CCTV1 (Gốc)
 http://74.91.26.218:82/live/cctv1hd.m3u8
 #EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV2.png" group-title="🇨🇳 | Trung Quốc",CCTV2 (Gốc)
@@ -2433,6 +2572,140 @@ http://74.91.26.218:82/live/cctv16hd.m3u8
 #EXTINF:-1 tvg-name="CCTV17" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV17.png" group-title="🇨🇳 | Trung Quốc",CCTV17 (Gốc)
 http://74.91.26.218:82/live/cctv17hd.m3u8
 
+
+
+#EXTINF:-1 tvg-id="cctv1" tvg-name="CCTV1" tvg-logo="https://i.postimg.cc/hGGV2QJ8/cctv1.png" group-title="🇨🇳 | Trung Quốc",CCTV1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://server.pdtvhd.com/hls/CCTV-1.m3u8
+#EXTINF:-1 tvg-id="cctv2" tvg-name="CCTV2" tvg-logo="https://i.postimg.cc/wMP69HKn/CCTV2.png" group-title="🇨🇳 | Trung Quốc",CCTV2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://server.pdtvhd.com/hls/CCTV-2.m3u8
+#EXTINF:-1 tvg-id="cctv3" tvg-name="CCTV3" tvg-logo="https://i.postimg.cc/GhLWHMMW/logo.png" group-title="🇨🇳 | Trung Quốc",CCTV3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://server.pdtvhd.com/hls/CCTV-3.m3u8
+#EXTINF:-1 tvg-id="cctv4" tvg-name="CCTV4" tvg-logo="https://i.postimg.cc/QdcXZRfM/CCTV4.png" group-title="🇨🇳 | Trung Quốc",CCTV4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://server.pdtvhd.com/hls/CCTV-4.m3u8
+#EXTINF:-1 tvg-id="cctv5" tvg-name="CCTV5" tvg-logo="https://i.postimg.cc/gJMv42WT/logo-(2).png" group-title="🇨🇳 | Trung Quốc",CCTV5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://server.pdtvhd.com/hls/CCTV-5.m3u8
+#EXTINF:-1 tvg-id="cctv5plus" tvg-name="CCTV5plus" tvg-logo="https://i.postimg.cc/nVgRqpGW/logo-(3).png" group-title="🇨🇳 | Trung Quốc",CCTV5plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://server.pdtvhd.com/hls/CCTV-5pl.m3u8
+#EXTINF:-1 tvg-id="cctv6" tvg-name="CCTV6" tvg-logo="https://i.postimg.cc/fRzdbSf2/6.png.png" group-title="🇨🇳 | Trung Quốc",CCTV6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://server.pdtvhd.com/hls/cctv6.m3u8
+#EXTINF:-1 tvg-id="cctv7" tvg-name="CCTV7" tvg-logo="https://i.postimg.cc/k5cqBW3C/CCTV7.png" group-title="🇨🇳 | Trung Quốc",CCTV7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://server.pdtvhd.com/hls/cctv7.m3u8
+#EXTINF:-1 tvg-id="cctv8" tvg-name="CCTV8" tvg-logo="https://i.postimg.cc/m2wcK2GW/8.png.png" group-title="🇨🇳 | Trung Quốc",CCTV8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://server.pdtvhd.com/hls/cctv8.m3u8
+#EXTINF:-1 tvg-id="cctv8k" tvg-name="CCTV8k" tvg-logo="https://i.postimg.cc/x8yGSfty/logo.png" group-title="🇨🇳 | Trung Quốc",CCTV8k
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://server.pdtvhd.com/hls/ctv8k.m3u8
+#EXTINF:-1 tvg-id="cctv9" tvg-name="CCTV9" tvg-logo="https://i.postimg.cc/dVNhtH13/9.png.png" group-title="🇨🇳 | Trung Quốc",CCTV9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://server.pdtvhd.com/hls/cctv9.m3u8
+#EXTINF:-1 tvg-id="cctv10" tvg-name="CCTV10" tvg-logo="https://i.postimg.cc/T1ZXZ9mN/CCTV10.png" group-title="🇨🇳 | Trung Quốc",CCTV10
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://server.pdtvhd.com/hls/cctv10.m3u8
+#EXTINF:-1 tvg-id="cctv11" tvg-name="CCTV11" tvg-logo="https://i.postimg.cc/R0Mz5q3Y/11.png" group-title="🇨🇳 | Trung Quốc",CCTV11
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://server.pdtvhd.com/hls/cctv11.m3u8
+#EXTINF:-1 tvg-id="cctv12" tvg-name="CCTV12" tvg-logo="https://i.postimg.cc/ydx4x5yL/12.png" group-title="🇨🇳 | Trung Quốc",CCTV12
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://server.pdtvhd.com/hls/cctv12.m3u8
+#EXTINF:-1 tvg-id="cctv13" tvg-name="CCTV13" tvg-logo="https://i.postimg.cc/wT6M58RX/13.png" group-title="🇨🇳 | Trung Quốc",CCTV13
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://server.pdtvhd.com/hls/cctv13.m3u8
+#EXTINF:-1 tvg-id="cctv14" tvg-name="CCTV14" tvg-logo="https://i.postimg.cc/c6qVDJyk/14.png" group-title="🇨🇳 | Trung Quốc",CCTV14
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://server.pdtvhd.com/hls/cctv14.m3u8
+#EXTINF:-1 tvg-id="cctv15" tvg-name="CCTV15" tvg-logo="https://i.postimg.cc/v8pTRLQw/15.png" group-title="🇨🇳 | Trung Quốc",CCTV15
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://server.pdtvhd.com/hls/cctv15.m3u8
+#EXTINF:-1 tvg-id="cctv16" tvg-name="CCTV16" tvg-logo="https://i.postimg.cc/rpWqXQtd/16.png" group-title="🇨🇳 | Trung Quốc",CCTV16
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://server.pdtvhd.com/hls/cctv17.m3u8
+#EXTINF:-1 tvg-id="cctv17" tvg-name="CCTV17" tvg-logo="https://i.postimg.cc/qRx0gqLX/17.png" group-title="🇨🇳 | Trung Quốc",CCTV17
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://server.pdtvhd.com/hls/cctv16.m3u8
+#EXTINF:-1 tvg-id="yunnan" tvg-name="Yunnan" tvg-logo="https://i.postimg.cc/JnpcdJWR/logo-(7).png" group-title="🇨🇳 | Trung Quốc",Yunnan
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://live.pdtvhd.com/hls/Yunnan.m3u8
+#EXTINF:-1 tvg-id="shenzhen" tvg-name="Shenzhen" tvg-logo="https://i.postimg.cc/VvNxtYDz/logo-(3).png" group-title="🇨🇳 | Trung Quốc",Shenzhen
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://live.pdtvhd.com/hls/Shenzhen.m3u8
+#EXTINF:-1 tvg-id="brtv" tvg-name="BRTV" tvg-logo="https://i.postimg.cc/RCyx3MCV/logo-(1).png" group-title="🇨🇳 | Trung Quốc",BRTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://server.pdtvhd.com/hls/brtv.m3u8
+#EXTINF:-1 tvg-id="xiamen" tvg-name="Xiamen" tvg-logo="https://i.postimg.cc/wMskZZBR/logo-(4).png" group-title="🇨🇳 | Trung Quốc",Xiamen
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://live.pdtvhd.com/hls/XiamenStar.m3u8
+#EXTINF:-1 tvg-id="jilin" tvg-name="Jilin" tvg-logo="https://i.postimg.cc/rsSywGyv/logo-(6).png" group-title="🇨🇳 | Trung Quốc",Jilin
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://live.pdtvhd.com/hls/JilinTVStation.m3u8
+#EXTINF:-1 tvg-id="jiang" tvg-name="Jiang" tvg-logo="https://i.postimg.cc/GphjPzZq/logo-(8).png" group-title="🇨🇳 | Trung Quốc",Jiang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://live.pdtvhd.com/hls/Jiang.m3u8
+#EXTINF:-1 tvg-id="hebei" tvg-name="Hebei" tvg-logo="https://i.postimg.cc/vHTMjd58/logo-(9).png" group-title="🇨🇳 | Trung Quốc",Hebei
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://live.pdtvhd.com/hls/Hebei.m3u8
+#EXTINF:-1 tvg-id="henan" tvg-name="Henan" tvg-logo="https://i.postimg.cc/k5ffLLQJ/logo-(10).png" group-title="🇨🇳 | Trung Quốc",Henan
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://live.pdtvhd.com/hls/Henan.m3u8
+#EXTINF:-1 tvg-id="hubei" tvg-name="Hubei" tvg-logo="https://i.postimg.cc/HkCLDMKJ/hu-bei-wei-shi.png" group-title="🇨🇳 | Trung Quốc",Hubei
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://live.pdtvhd.com/hls/Hubei.m3u8
+#EXTINF:-1 tvg-id="gansu-tv" tvg-name="Gansu TV" tvg-logo="https://i.postimg.cc/ZqHnLqw6/gan-su-wei-shi.png" group-title="🇨🇳 | Trung Quốc",Gansu TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://live.pdtvhd.com/hls/Gansu.m3u8
+#EXTINF:-1 tvg-id="hebei-tv" tvg-name="Hebei TV" tvg-logo="https://i.postimg.cc/6pwGVFBZ/he-bei-wei-shi.png" group-title="🇨🇳 | Trung Quốc",Hebei TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8
+#EXTINF:-1 tvg-id="guangxi-tv" tvg-name="Guangxi TV" tvg-logo="https://i.postimg.cc/PrHq0Z0f/guang-xi-wei-shi.png" group-title="🇨🇳 | Trung Quốc",Guangxi TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://restream.pdtvhd.com/memfs/8c54d323-6807-4925-9fac-d60dc533f8df.m3u8
+#EXTINF:-1 tvg-id="dragon-tv" tvg-name="Dragon TV" tvg-logo="https://i.postimg.cc/8PwT3Yhx/dong-fang-wei-shi.png" group-title="🇨🇳 | Trung Quốc",Dragon TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8
+#EXTINF:-1 tvg-id="bbs-tv" tvg-name="BBS TV" tvg-logo="https://i.postimg.cc/NjWSP8PS/BBS-TV.png" group-title="🇨🇳 | Trung Quốc",BBS TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
+https://restream.pdtvhd.com/memfs/f1bcba17-9057-4b36-b8f9-782bbe9cc1f9.m3u8
 
 
 
