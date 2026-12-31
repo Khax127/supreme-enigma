@@ -244,7 +244,30 @@ https://d2dw21aq0j0l5c.cloudfront.net/playlist_3840x2160.m3u8
 https://d3thiix3tzne5u.cloudfront.net/playlist2160p.m3u8 
 
 
-
+#EXTINF:-1 group-title="📦| VTV" tvg-id="vtv1hd" group-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Vietnam_Television_logo_from_2013.svg/3840px-Vietnam_Television_logo_from_2013.svg.png" tvg-logo="https://s129144.cdn.mytvnet.vn/vimages/18/8d/d2/24/4b/b6/18d24-pvtv1hd-channel-unkn.png" catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=210&time=${start}&offset=${duration}",VTV1 (FPTPlay) 
+https://flive-llc.fptplay53.net/live/media/vtv1/live247-hls-avc-192/vtv1-avc1_5600000=10000-mp4a_140800_vie=20000.m3u8
+#EXTINF:-1 tvg-id="vtv2hd" group-title="📦| VTV" tvg-logo="https://s129144.cdn.mytvnet.vn/vimages/82/27/7f/f1/11/17/827f1-pvtv2hd-channel-unkn.png" catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=377&time=${start}&offset=${duration}" ,VTV2 (FPTPlay) 
+https://flive-llc.fptplay53.net/live/media/vtv2/live247-hls-avc-192/vtv2-avc1_5600000=10000-mp4a_140800_vie=20000.m3u8
+#EXTINF:-1 tvg-id="vtv3hd" group-title="📦| VTV" tvg-logo="https://s129144.cdn.mytvnet.vn/vimages/f0/06/64/47/7b/bd/f0647-pvtv3hd-channel-unkn.png" catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=211&time=${start}&offset=${duration}",VTV3 (FPTPlay) 
+https://flive-llc.fptplay53.net/live/media/vtv3/live247-hls-avc-192/vtv3-avc1_5600000=10000-mp4a_140800_vie=20000.m3u8
+#EXTINF:-1 tvg-id="vtv4hd" group-title="📦| VTV" tvg-logo="https://s129144.cdn.mytvnet.vn/vimages/bb/b4/47/7a/af/fd/bb47a-pvtv4hd-channel-unkn.png" catchup="append" catchup-days="2" catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=378&time=${start}&offset=${duration}" catchup="append" catchup-days="2" catchup-source="https://live-zlr1.tv360.vn/manifest/f86bb850-f6ef-4c9d-b0ad-b8fe16ef27e9/catchup/1080p-5M/1080p-5M.m3u8?media=true&start=${start}&stop=${end}",VTV4 (FPTPlay) 
+https://flive-llc.fptplay53.net/live/media/vtv4/live247-hls-avc-192/vtv4-avc1_5600000=10000-mp4a_140800_vie=20000.m3u8
+#EXTINF:-1 tvg-id="vtv5hd" group-title="📦| VTV" tvg-logo="https://s129144.cdn.mytvnet.vn/vimages/4b/b0/01/17/7a/a7/4b017-pvtv5hd-channel-unkn.png" catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=379&time=${start}&offset=${duration}", VTV5 (FPTPlay) 
+https://flive-llc.fptplay53.net/live/media/vtv5/live247-hls-avc-192/vtv5-avc1_5600000=10000-mp4a_140800_vie=20000.m3u8
+#EXTINF:-1 tvg-id="vtv5hdtnb" group-title="📦| VTV" tvg-logo="https://s129144.cdn.mytvnet.vn/vimages/6c/c7/7a/aa/a6/6a/6c7aa-pvtv5tynambhd-channel-unkn.png" catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=615&time=${start}&offset=${duration}"  catchup="append" catchup-days="2" catchup-source="https://live-zlr1.tv360.vn/manifest/e8c66db4-15c3-44cb-873b-d0f67a3ed4b2/catchup/1080p/1080p.m3u8?media=true&start=${start}&stop=${end}", VTV5 Tây Nam Bộ (FPTPlay) 
+https://flive-llc.fptplay53.net/live/media/vtv5tnb/live-hls-avc-192/vtv5tnb-avc1_4000000=10000-mp4a_140800_vie=20000.m3u8
+#EXTINF:-1 tvg-id="vtv5hdtn" group-title="📦| VTV" tvg-logo="https://s129144.cdn.mytvnet.vn/vimages/ae/ee/ef/f2/20/00/aeef2-pvtv5tynguynhd-channel-unkn.png" catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=642&time=${start}&offset=${duration}" , VTV5 Tây Nguyên (FPTPlay) 
+https://flive-llc.fptplay53.net/live/media/vtv5tn/live-hls-avc-192/vtv5tn-avc1_4000000=10000-mp4a_140800_vie=20000.m3u8
+#EXTINF:-1 tvg-id="vtv6hd" group-title="📦| VTV" tvg-logo="https://s129144.cdn.mytvnet.vn/vimages/cd/d0/0f/f7/7c/cc/cd0f7-pvtv6hd-channel-unkn.png", VTV6 (FPTPlay) 
+https://flive-llc.fptplay53.net/live/media/vtv6/live247-hls-avc-192/vtv6-avc1_5600000=10000-mp4a_140800_vie=20000.m3u8
+#EXTINF:-1 tvg-id="vtv7hd" group-title="📦| VTV" tvg-logo="https://s129144.cdn.mytvnet.vn/vimages/6d/d8/8e/e7/73/3e/6d8e7-pvtv7hd-channel-unkn.png"  catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=459&time=${start}&offset=${duration}"  catchup="append" catchup-days="2" catchup-source="https://code.vthanhtivi.pw/xemlai/mytv/459/hd/dvr-${start}-${offset}.m3u8", VTV7 (FPTPlay) 
+https://flive-llc.fptplay53.net/live/media/vtv7/live247-hls-avc-192/vtv7-avc1_5600000=10000-mp4a_140800_vie=20000.m3u8
+#EXTINF:-1 tvg-id="vtv8hd" group-title="📦| VTV" tvg-logo="https://s129144.cdn.mytvnet.vn/vimages/9d/dd/d8/8e/e2/20/9dd8e-pvtv8hd-channel-unkn.png" catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=380&time=${start}&offset=${duration}"  catchup="append" catchup-days="2" catchup-source="https://code.vthanhtivi.pw/xemlai/mytv/380/hd/dvr-${start}-${offset}.m3u8", VTV8 (FPTPlay) 
+https://flive-llc.fptplay53.net/live/media/vtv8/live-hls-avc-192/vtv8-avc1_4000000=10000-mp4a_140800_vie=20000.m3u8
+#EXTINF:-1 tvg-id="vtv9hd" group-title="📦| VTV"  tvg-logo="https://s129144.cdn.mytvnet.vn/vimages/a2/23/3d/db/bb/b0/a23db-pvtv9hd-channel-unkn.png" catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=381&time=${start}&offset=${duration}" catchup="append" catchup-days="2" catchup-source="https://code.vthanhtivi.pw/xemlai/mytv/381/hd/dvr-${start}-${offset}.m3u8", VTV9 (FPTPlay) 
+https://flive-llc.fptplay53.net/live/media/vtv9/live247-hls-avc-192/vtv9-avc1_5600000=10000-mp4a_140800_vie=20000.m3u8
+#EXTINF:-1 tvg-id="vtv10hd" group-title="📦| VTV" tvg-logo="https://s129144.cdn.mytvnet.vn/vimages/91/13/3a/af/f0/0d/913af-pvtv10hd-channel-unkn.png"  catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=212&time=${start}&offset=${duration}" catchup="append" catchup-days="2" catchup-source="https://live-zlr1.tv360.vn/manifest/d055b75f-05c9-4799-8581-c46b60b878dd/catchup/1080p/1080p.m3u8?media=true&start=${start}&stop=${end}", VTV10 (FPTPlay) 
+https://flive-llc.fptplay53.net/live/media/vtv10/live247-hls-avc-192/vtv10-avc1_5600000=10000-mp4a_140800_vie=20000.m3u8
 
 
 #EXTINF:-1 group-title="📦| VTV" tvg-id="vtv1hd" group-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Vietnam_Television_logo_from_2013.svg/3840px-Vietnam_Television_logo_from_2013.svg.png" tvg-logo="https://s129144.cdn.mytvnet.vn/vimages/18/8d/d2/24/4b/b6/18d24-pvtv1hd-channel-unkn.png" catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=210&time=${start}&offset=${duration}",VTV1 (VTVGo) 
@@ -285,6 +308,8 @@ https://tv.vietanhtv.top/vieon/vieon.php?id=vtv5-hd
 
 
 
+#EXTINF:-1 tvg-id="onviegiaitri" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-viegiaitri.jpg" catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=197&time=${start}&offset=${duration}",ON Vie Giải trí (VTVPrime) 
+https://livevlisctcdnw.seenow.vn/vtvcabvtvgo/GIAITRI_TV_HD/index.m3u8
 #EXTINF:-1 tvg-id="onviegiaitri" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-viegiaitri.jpg" catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=197&time=${start}&offset=${duration}",ON Vie Giải trí (TV360) (sv1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=180
@@ -295,19 +320,18 @@ https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/vtvcab-1-vie-giai-tri-
 
 
 
+#EXTINF:-1 tvg-id="onphimviet" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-phimviet.jpg"  catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=198&time=${start}&offset=${duration}", ON Phim Việt (VTVPrime) 
+https://livevlisctcdnw.seenow.vn/vtvcabvtvgo/PHIM_VIET/index.m3u8
 #EXTINF:-1 tvg-id="onphimviet" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-phimviet.jpg"  catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=198&time=${start}&offset=${duration}", ON Phim Việt (TV360) (sv1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-https://tpninosaga.duckdns.org/source/tv360.m3u8?id=175
-#EXTINF:-1 tvg-id="onphimviet" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-phimviet.jpg"  catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=198&time=${start}&offset=${duration}", ON Phim Việt (TV360) (sv2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://vmttv.dpdns.org/tv360/?id=vtvcab-2-phim-viet-hd
-#EXTINF:-1 tvg-id="onphimviet" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-phimviet.jpg"  catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=198&time=${start}&offset=${duration}", ON Phim Việt (MyTV)
+#EXTINF:-1 tvg-id="onphimviet" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-phimviet.jpg"  catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=198&time=${start}&offset=${duration}", ON Phim Việt (TV360) (sv2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/vtvcab-2-phim-viet-hd/KenhCoBan.m3u8
 
 
-
-
+#EXTINF:-1 tvg-id="onmovies" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-movies.jpg"  catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=435&time=${start}&offset=${duration}", On Movies - You TV (VTVPrime) 
+https://livevlisctcdnw.seenow.vn/vtvcabvtvgo/VAN_HOA/index.m3u8
 #EXTINF:-1 tvg-id="onmovies" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-movies.jpg"  catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=435&time=${start}&offset=${duration}", On Movies - You TV (TV360) (sv1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=181
@@ -316,8 +340,8 @@ https://freem3u.xyz/api/live/play.m3u8?vid=181
 https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/vtvcab-4-on-movies/KenhCoBan.m3u8
 
 
-
-
+#EXTINF:-1 tvg-id="onechannel" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-echannel.jpg" catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=202&time=${start}&offset=${duration}", ON E- Channel (VTVPrime) 
+https://livevlisctcdnw.seenow.vn/vtvcabvtvgo/E_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="onechannel" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-echannel.jpg" catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=202&time=${start}&offset=${duration}", ON E- Channel (TV360) (sv1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=182
@@ -327,10 +351,8 @@ https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/vtvcab-5-e-channel-hd/
 
 
 
-
-
-
-
+#EXTINF:-1 tvg-id="ono2tv" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-o2tv.jpg" catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=27&time=${start}&offset=${duration}", On O2TV (VTVPrime) 
+https://livevlisctcdnw.seenow.vn/vtvcabvtvgo/O2_TV/index.m3u8
 #EXTINF:-1 tvg-id="ono2tv" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-o2tv.jpg" catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=27&time=${start}&offset=${duration}", On O2TV (TV360) (sv1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=136
@@ -339,7 +361,8 @@ https://freem3u.xyz/api/live/play.m3u8?vid=136
 https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/o2tv/KenhCoBan.m3u8
 
 
-
+#EXTINF:-1 tvg-id="onbibi" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-bibi.jpg" catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=205&time=${start}&offset=${duration}", On BiBi (VTVPrime) 
+https://livevlisctcdnw.seenow.vn/vtvcabvtvgo/BIBI/index.m3u8
 #EXTINF:-1 tvg-id="onbibi" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-bibi.jpg" catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=205&time=${start}&offset=${duration}", On BiBi (TV360) (sv1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=178
@@ -347,7 +370,8 @@ https://freem3u.xyz/api/live/play.m3u8?vid=178
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/vtvcab-8-bi-bi-sd/KenhCoBan.m3u8
 
-
+#EXTINF:-1 tvg-id="oninfotv" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-infotv.jpg" catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=437&time=${start}&offset=${duration}", ON Info TV (VTVPrime) 
+https://livevlisctcdnw.seenow.vn/vtvcabvtvgo/INFO_TV/index.m3u8
 #EXTINF:-1 tvg-id="oninfotv" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-infotv.jpg" catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=437&time=${start}&offset=${duration}", ON Info TV (TV360) (sv1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=189
@@ -355,7 +379,8 @@ https://freem3u.xyz/api/live/play.m3u8?vid=189
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/vtvcab-9-infotv-hd/KenhCoBan.m3u8
 
-
+#EXTINF:-1 tvg-id="oncine" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-cine.jpg" catchup="append" catchup-days="2" catchup-source="https://api.vthanhtivi.pw/v1/dvr/vieon/vtvcab10-on-cine/${start}/${offset}", ON Cine (VTVPrime) 
+https://livevlisctcdnw.seenow.vn/vtvcabvtvgo/FILM_TV/index.m3u8
 #EXTINF:-1 tvg-id="oncine" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-cine.jpg" catchup="append" catchup-days="2" catchup-source="https://api.vthanhtivi.pw/v1/dvr/vieon/vtvcab10-on-cine/${start}/${offset}", ON Cine (TV360) (sv1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=176
@@ -363,7 +388,8 @@ https://freem3u.xyz/api/live/play.m3u8?vid=176
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/vtvcab10-on-cine-hd/KenhCoBan.m3u8
 
-
+#EXTINF:-1 tvg-id="onstyle" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-style.jpg" catchup="append" catchup-days="2" catchup-source="https://api.vthanhtivi.pw/v1/dvr/vieon/vtvcab12-style-tv/${start}/${offset}", ON Style TV (VTVPrime) 
+https://livevlisctcdnw.seenow.vn/vtvcabvtvgo/STYLE_TV_HD/index.m3u8
 #EXTINF:-1 tvg-id="onstyle" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-style.jpg" catchup="append" catchup-days="2" catchup-source="https://api.vthanhtivi.pw/v1/dvr/vieon/vtvcab12-style-tv/${start}/${offset}", ON Style TV (TV360) (sv1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=184
@@ -373,6 +399,8 @@ https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/vtvcab-12-styletv-hd/K
 
 
 
+#EXTINF:-1 tvg-id="onmusic" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-music.jpg" catchup="append" catchup-days="2" catchup-source="https://api.vthanhtivi.pw/v1/dvr/vieon/vtvcab15/${start}/${offset}", On Music (VTVPrime) 
+https://livevlisctcdnw.seenow.vn/vtvcabvtvgo/M_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="onmusic" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-music.jpg" catchup="append" catchup-days="2" catchup-source="https://api.vthanhtivi.pw/v1/dvr/vieon/vtvcab15/${start}/${offset}", On Music (TV360) (sv1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=185
@@ -380,8 +408,8 @@ https://freem3u.xyz/api/live/play.m3u8?vid=185
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/vtvcab15-on-music/KenhCoBan.m3u8
 
-
-
+#EXTINF:-1 tvg-id="vtvcab13-on-homeshopping" group-title="🧡| VTVCab + SPOTV" tvg-logo="https://img-zlr1.tv360.vn/image1/2024/07/16/16/1721123708752/b08f2f10f9ae_640_360.png",VTVcab13-On Homeshopping (VTVPrime) 
+https://livevlisctcdnw.seenow.vn/mean/VTVCAB13/index.m3u8
 #EXTINF:-1 tvg-id="vtvcab13-on-homeshopping" group-title="🧡| VTVCab + SPOTV" tvg-logo="https://img-zlr1.tv360.vn/image1/2024/07/16/16/1721123708752/b08f2f10f9ae_640_360.png",VTVcab13-On Homeshopping (TV360) (sv1)
 https://freem3u.xyz/api/live/play.m3u8?vid=27
 #EXTINF:-1 tvg-id="vtvcab13-on-homeshopping" group-title="🧡| VTVCab + SPOTV" tvg-logo="https://img-zlr1.tv360.vn/image1/2024/07/16/16/1721123708752/b08f2f10f9ae_640_360.png",VTVcab13-On Homeshopping (TV360) (sv2)
@@ -389,8 +417,8 @@ https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/vtvcab13-on-homeshoppi
 
 
 
-
-
+#EXTINF:0 tvg-id="ontrending" type="stream" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-trending.jpg", ON Trending TV (VTVPrime) 
+https://livevlisctcdnw.seenow.vn/vtvcabvtvgo/YEAH1_TV/index.m3u8
 #EXTINF:0 tvg-id="ontrending" type="stream" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-trending.jpg", ON Trending TV (TV360) (sv1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=186
@@ -399,6 +427,9 @@ https://freem3u.xyz/api/live/play.m3u8?vid=186
 https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/vtvcab17-trending-tv/KenhCoBan.m3u8
 
 
+
+#EXTINF:-1 tvg-id="onviedramas" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-viedramas.jpg" catchup="append" catchup-days="2" catchup-source="https://api.vthanhtivi.pw/v1/dvr/vieon/vie-dramas-hd/${start}/${offset}", ON Vie Dramas (VTVPrime) 
+https://livevlisctcdnw.seenow.vn/vtvcabvtvgo/D_DRAMAS_HD/index.m3u8
 #EXTINF:-1 tvg-id="onviedramas" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-viedramas.jpg" catchup="append" catchup-days="2" catchup-source="https://api.vthanhtivi.pw/v1/dvr/vieon/vie-dramas-hd/${start}/${offset}", ON Vie Dramas (TV360) (sv1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 https://freem3u.xyz/api/live/play.m3u8?vid=177
@@ -407,6 +438,8 @@ https://freem3u.xyz/api/live/play.m3u8?vid=177
 https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/vtvcab19-vie-dramas/KenhCoBan.m3u8
 
 
+#EXTINF:-1 tvg-id="onvfamily" type="stream" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-vfamily.jpg", ON V Family (VTVPrime) 
+https://livevlisctcdnw.seenow.vn/vtvcabvtvgo/VFAMILY/index.m3u8
 #EXTINF:-1 tvg-id="onvfamily" type="stream" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-vfamily.jpg", ON V Family (TV360) (sv1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=187
@@ -414,7 +447,8 @@ https://freem3u.xyz/api/live/play.m3u8?vid=187
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/vtvcab-20-v-family-hd/KenhCoBan.m3u8
 
-
+#EXTINF:-1 tvg-id="onkids" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-kids.jpg" catchup="append" catchup-days="2" catchup-source="https://api.vthanhtivi.pw/v1/dvr/vieon/vtvcab21-cartoon-kid/${start}/${offset}", On Kids (VTVPrime) 
+https://livevlisctcdnw.seenow.vn/vtvcabvtvgo/BIBI_PLUS_clear/index.m3u8
 #EXTINF:-1 tvg-id="onkids" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-kids.jpg" catchup="append" catchup-days="2" catchup-source="https://api.vthanhtivi.pw/v1/dvr/vieon/vtvcab21-cartoon-kid/${start}/${offset}", On Kids (TV360) (sv1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=179
@@ -422,7 +456,8 @@ https://freem3u.xyz/api/live/play.m3u8?vid=179
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36 
 https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/vtvcab-21-cartoon-kids-hd/KenhCoBan.m3u8
 
-
+#EXTINF:-1 tvg-id="onlife" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-life.jpg" catchup="append" catchup-days="2" catchup-source="https://api.vthanhtivi.pw/v1/dvr/vieon/vtvcab22-life-tv/${start}/${offset}", On Life (VTVPrime) 
+https://livevlisctcdnw.seenow.vn/vtvcabvtvgo/LIFE_TV/index.m3u8
 #EXTINF:-1 tvg-id="onlife" group-title="🧡| VTVCab + SPOTV" tvg-logo="http://image1.blaosolar.vn/logo/on-life.jpg" catchup="append" catchup-days="2" catchup-source="https://api.vthanhtivi.pw/v1/dvr/vieon/vtvcab22-life-tv/${start}/${offset}", On Life (TV360) (sv1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=188
@@ -460,6 +495,7 @@ https://russia.zakshin.online/International/SPOTV2/2?r2h-token=x7b9p
 #EXTINF:-1 tvg-id="spotv2" group-title="🧡| VTVCab + SPOTV" tvg-logo="https://s12921.cdn.mytvnet.vn/vimages/53/3d/db/b8/85/59/53db8-pspotv2hd-channel-unkn.png", SPOTV2 (sv3)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://russia.zakshin.online/International/SPOTV2/3?r2h-token=x7b9p
+
 
 
 #-*--HTV&HTVC-*--#
